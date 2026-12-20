@@ -1,0 +1,1 @@
+- [ ] Strona główna: mniej tekstu, więcej grafik i zrzutów ekranu.
