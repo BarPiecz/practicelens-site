@@ -1,1 +1,2 @@
-- [x] Strona główna: mniej tekstu, więcej grafik (ilustracje SVG). Do zrobienia: prawdziwe zrzuty ekranu na danych testowych.
+- [x] Strona główna: mniej tekstu, więcej grafik i zrzutów ekranu (dane testowe).
+- [x] Samouczek Getting started.
