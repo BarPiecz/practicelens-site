@@ -1,1 +1,1 @@
-- [ ] Strona główna: mniej tekstu, więcej grafik i zrzutów ekranu.
+- [x] Strona główna: mniej tekstu, więcej grafik (ilustracje SVG). Do zrobienia: prawdziwe zrzuty ekranu na danych testowych.

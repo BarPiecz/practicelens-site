@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PracticeLens – Cliniko reports in Google Sheets</title>
-<meta name="description" content="PracticeLens is a Google Sheets add-on that turns your Cliniko data into revenue, appointment and patient reports, right inside your spreadsheet.">
+<meta name="description" content="Google Sheets add-on that turns your Cliniko data into revenue, appointment and patient reports.">
 <link rel="canonical" href="https://practicelens.example/">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -15,62 +15,92 @@
 </div></header>
 
 <div class="hero"><div class="wrap">
-  <h1>Your Cliniko numbers, in a Google Sheet, in one click.</h1>
-  <p>PracticeLens is a Google Sheets add-on for clinics that use Cliniko. Connect your account and get ready-made reports on revenue, appointments and patients, without exports, copy-pasting or formulas.</p>
-  <a class="btn" href="#install">Get the add-on</a><a class="btn ghost" href="#reports">See the reports</a>
+  <div>
+    <h1>Cliniko reports in Google Sheets, in one click.</h1>
+    <p>Revenue, appointments and patients. No exports, no formulas.</p>
+    <a class="btn" href="#install">Get the add-on</a>
+  </div>
+  <!-- Illustrative mockup, sample shapes only -->
+  <svg viewBox="0 0 520 340" role="img" aria-label="Illustration of a Google Sheet with a PracticeLens report and chart">
+    <rect width="520" height="340" rx="12" fill="#fff"/>
+    <rect width="520" height="36" rx="12" fill="#0f7b6c"/><rect y="24" width="520" height="12" fill="#0f7b6c"/>
+    <circle cx="20" cy="18" r="5" fill="#fff" opacity=".6"/><circle cx="38" cy="18" r="5" fill="#fff" opacity=".6"/><circle cx="56" cy="18" r="5" fill="#fff" opacity=".6"/>
+    <g fill="#e3e7ee"><rect x="20" y="56" width="200" height="14" rx="3" fill="#cfe9e3"/>
+      <rect x="20" y="80" width="200" height="12" rx="3"/><rect x="20" y="100" width="200" height="12" rx="3"/><rect x="20" y="120" width="200" height="12" rx="3"/>
+      <rect x="20" y="140" width="200" height="12" rx="3"/><rect x="20" y="160" width="200" height="12" rx="3"/><rect x="20" y="180" width="200" height="12" rx="3"/>
+      <rect x="20" y="200" width="200" height="12" rx="3"/><rect x="20" y="220" width="200" height="12" rx="3"/></g>
+    <rect x="240" y="56" width="260" height="260" rx="8" fill="#f3f7f6"/>
+    <g fill="#0f7b6c"><rect x="262" y="210" width="24" height="80" rx="3"/><rect x="296" y="180" width="24" height="110" rx="3"/><rect x="330" y="195" width="24" height="95" rx="3"/>
+      <rect x="364" y="150" width="24" height="140" rx="3"/><rect x="398" y="130" width="24" height="160" rx="3"/><rect x="432" y="100" width="24" height="190" rx="3"/></g>
+    <polyline points="274,200 308,170 342,185 376,140 410,120 444,90" fill="none" stroke="#f2a33a" stroke-width="3"/>
+    <line x1="256" y1="290" x2="484" y2="290" stroke="#c4ccd6"/>
+    <rect x="256" y="70" width="90" height="10" rx="3" fill="#c4ccd6"/>
+  </svg>
 </div></div>
 
 <section id="how"><div class="wrap">
-  <h2>How it works</h2>
-  <p class="lead">PracticeLens runs inside your own Google Sheets file. Your data goes straight from Cliniko to your spreadsheet.</p>
-  <ol class="steps">
-    <li><strong>Install the add-on</strong> in Google Sheets and open the PracticeLens sidebar.</li>
-    <li><strong>Paste your Cliniko API key.</strong> It is saved in your Google account's private add-on storage, not on our servers.</li>
-    <li><strong>Pick a report and a time range.</strong> PracticeLens builds a formatted sheet, which you can refresh any time.</li>
-  </ol>
+  <div class="icons">
+    <div><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="8" width="48" height="48" rx="12" fill="#e8f5f2"/><path d="M32 20v24M20 32h24" stroke="#0f7b6c" stroke-width="5" stroke-linecap="round"/></svg>
+      <strong>1. Install</strong><p>Add it to Google Sheets.</p></div>
+    <div><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="8" width="48" height="48" rx="12" fill="#e8f5f2"/><circle cx="26" cy="32" r="8" fill="none" stroke="#0f7b6c" stroke-width="4"/><path d="M34 32h16M44 32v7" stroke="#0f7b6c" stroke-width="4" stroke-linecap="round"/></svg>
+      <strong>2. Connect</strong><p>Paste your Cliniko API key.</p></div>
+    <div><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="8" width="48" height="48" rx="12" fill="#e8f5f2"/><g fill="#0f7b6c"><rect x="18" y="34" width="7" height="12" rx="2"/><rect x="29" y="26" width="7" height="20" rx="2"/><rect x="40" y="18" width="7" height="28" rx="2"/></g></svg>
+      <strong>3. Report</strong><p>Pick a report. Done.</p></div>
+  </div>
 </div></section>
 
 <section id="reports" class="alt"><div class="wrap">
-  <h2>Three reports, ready to use</h2>
-  <p class="lead">Each report lands on its own sheet, so you can filter, chart or share it like any other Google Sheet.</p>
+  <h2>Three reports</h2>
+  <p class="lead">Each one lands on its own sheet.</p>
   <div class="grid">
-    <div class="card"><h3>Revenue</h3><p>Invoiced revenue by practitioner and month, with a monthly total chart.</p>
-      <ul><li>See which months and practitioners drive income</li><li>Shown in your account's currency</li></ul></div>
-    <div class="card"><h3>Appointments</h3><p>Appointment counts by practitioner and month.</p>
-      <ul><li>Track workload and utilisation trends</li><li>Spot busy and quiet periods</li></ul></div>
-    <div class="card"><h3>New vs returning patients</h3><p>New and returning patients by month.</p>
-      <ul><li>Understand growth and retention</li><li>Measure the effect of marketing</li></ul></div>
+    <div class="card">
+      <svg viewBox="0 0 240 140" aria-hidden="true"><g fill="#0f7b6c"><rect x="24" y="80" width="22" height="40" rx="3"/><rect x="58" y="60" width="22" height="60" rx="3"/><rect x="92" y="70" width="22" height="50" rx="3"/><rect x="126" y="40" width="22" height="80" rx="3"/><rect x="160" y="30" width="22" height="90" rx="3"/><rect x="194" y="20" width="22" height="100" rx="3"/></g><line x1="16" y1="120" x2="224" y2="120" stroke="#c4ccd6"/></svg>
+      <h3>Revenue</h3><p>By practitioner and month.</p></div>
+    <div class="card">
+      <svg viewBox="0 0 240 140" aria-hidden="true"><g fill="#c4ccd6"><rect x="24" y="22" width="60" height="12" rx="3" fill="#0f7b6c"/><rect x="96" y="22" width="56" height="12" rx="3" fill="#0f7b6c"/><rect x="164" y="22" width="52" height="12" rx="3" fill="#0f7b6c"/>
+        <rect x="24" y="46" width="60" height="10" rx="3"/><rect x="96" y="46" width="40" height="10" rx="3"/><rect x="164" y="46" width="30" height="10" rx="3"/>
+        <rect x="24" y="66" width="60" height="10" rx="3"/><rect x="96" y="66" width="48" height="10" rx="3"/><rect x="164" y="66" width="36" height="10" rx="3"/>
+        <rect x="24" y="86" width="60" height="10" rx="3"/><rect x="96" y="86" width="34" height="10" rx="3"/><rect x="164" y="86" width="26" height="10" rx="3"/>
+        <rect x="24" y="106" width="60" height="10" rx="3"/><rect x="96" y="106" width="52" height="10" rx="3"/><rect x="164" y="106" width="42" height="10" rx="3"/></g></svg>
+      <h3>Appointments</h3><p>Workload per practitioner and month.</p></div>
+    <div class="card">
+      <svg viewBox="0 0 240 140" aria-hidden="true"><g><rect x="24" y="70" width="22" height="50" rx="3" fill="#0f7b6c"/><rect x="24" y="50" width="22" height="20" fill="#f2a33a"/>
+        <rect x="58" y="62" width="22" height="58" rx="3" fill="#0f7b6c"/><rect x="58" y="44" width="22" height="18" fill="#f2a33a"/>
+        <rect x="92" y="58" width="22" height="62" rx="3" fill="#0f7b6c"/><rect x="92" y="34" width="22" height="24" fill="#f2a33a"/>
+        <rect x="126" y="54" width="22" height="66" rx="3" fill="#0f7b6c"/><rect x="126" y="36" width="22" height="18" fill="#f2a33a"/>
+        <rect x="160" y="48" width="22" height="72" rx="3" fill="#0f7b6c"/><rect x="160" y="26" width="22" height="22" fill="#f2a33a"/>
+        <rect x="194" y="44" width="22" height="76" rx="3" fill="#0f7b6c"/><rect x="194" y="18" width="22" height="26" fill="#f2a33a"/></g><line x1="16" y1="120" x2="224" y2="120" stroke="#c4ccd6"/></svg>
+      <h3>New vs returning</h3><p>Patient growth and retention.</p></div>
   </div>
+  <p class="note">Illustrations only, not real data.</p>
 </div></section>
 
 <section id="pricing"><div class="wrap">
   <h2>Pricing</h2>
-  <p class="lead">Start for free. Upgrade when you want more history and automation.</p>
   <div class="grid">
     <div class="card"><h3>Basic</h3><div class="price">Free</div>
-      <ul><li>All three reports</li><li>Manual refresh</li><li>Recent months of data</li></ul></div>
+      <ul class="ticks"><li>All three reports</li><li>Recent months</li></ul></div>
     <div class="card featured"><h3>Pro</h3><div class="price">$15 <small>/ month per clinic</small></div>
-      <ul><li>Everything in Basic</li><li>Full report history</li><li>One-click refresh of all reports</li><li>Priority email support</li></ul></div>
+      <ul class="ticks"><li>Full history</li><li>Refresh all in one click</li><li>Priority support</li></ul></div>
   </div>
-  <p class="note">Prices in USD, excluding applicable taxes. Plan details may change before general availability.</p>
+  <p class="note">USD, excl. taxes. May change before launch.</p>
 </div></section>
 
 <section id="install" class="alt"><div class="wrap">
   <h2>Get PracticeLens</h2>
-  <p class="lead">PracticeLens will be available on the Google Workspace Marketplace. Want early access? Get in touch below.</p>
+  <p class="lead">Coming soon to the Google Workspace Marketplace.</p>
   <!-- TODO: replace with the Google Workspace Marketplace listing URL -->
   <a class="btn" href="#contact">Request early access</a>
 </div></section>
 
 <section id="contact"><div class="wrap">
   <h2>Contact</h2>
-  <p class="lead">Questions, feedback or support requests: we're happy to help.</p>
-  <p>Email: <a href="mailto:hello@practicelens.example">hello@practicelens.example</a></p>
+  <p><a href="mailto:hello@practicelens.example">hello@practicelens.example</a></p>
 </div></section>
 
 <footer><div class="wrap">
   <a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="#contact">Contact</a>
-  <p>© 2026 PracticeLens. PracticeLens is not affiliated with or endorsed by Cliniko or Google. Google Sheets is a trademark of Google LLC.</p>
+  <p>© 2026 PracticeLens. Not affiliated with Cliniko or Google. Your data goes straight from Cliniko to your spreadsheet.</p>
 </div></footer>
 </body>
 </html>

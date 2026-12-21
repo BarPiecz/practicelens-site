@@ -37,3 +37,14 @@ footer a{color:var(--muted);margin-right:16px}
 .doc h2{font-size:22px;margin-top:36px}
 .doc .updated{color:var(--muted);margin-top:0}
 @media (max-width:640px){nav a{margin-left:12px}.btn.ghost{margin:10px 0 0}}
+/* visuals */
+.hero .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:center}
+.hero svg{width:100%;height:auto;filter:drop-shadow(0 12px 28px rgba(15,60,50,.15))}
+.card svg{width:100%;height:auto;margin-bottom:12px;border-radius:8px;background:#f3f7f6}
+.icons{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px;text-align:center}
+.icons svg{width:64px;height:64px;margin-bottom:8px}
+.icons p{margin:0;color:var(--muted)}
+.icons strong{display:block;color:var(--fg);margin-bottom:4px}
+.card ul.ticks{list-style:none;padding:0}
+.card ul.ticks li::before{content:"✓ ";color:var(--accent);font-weight:700}
+@media (max-width:800px){.hero .wrap{grid-template-columns:1fr}}
