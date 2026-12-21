@@ -1,12 +1,15 @@
 # PracticeLens website (GitHub Pages)
 
-Static site: `index.html`, `privacy.html`, `terms.html`, `style.css`.
+Static site in `docs/`. Before launch, replace these placeholders (search for `[[` and `practicelens.example`):
 
-Before publishing, replace these placeholders in all files:
-- `practicelens.example` – real domain (also in email addresses)
-- `[OPERATOR LEGAL NAME, ADDRESS]` – company/person operating the add-on
-- `[JURISDICTION]` – governing law (terms)
-- `#install` button in `index.html` – Google Workspace Marketplace URL
+| Placeholder | Where | What |
+|---|---|---|
+| `[[OPERATOR_NAME]]` | privacy, terms | Full name (and business name if registered) |
+| `[[OPERATOR_ADDRESS]]` | privacy, terms | Postal/correspondence address in Poland |
+| `[[EFFECTIVE_DATE]]` | privacy, terms | Date the documents take effect |
+| `[[PAYMENT_PROVIDER]]` | privacy, terms | e.g. Polar (polar.sh) as merchant of record |
+| `[[DOMAIN]]` | index.html canonical | Real domain |
+| `hello@practicelens.example` | all pages | Real contact email |
+| `#install` button | index.html | Google Workspace Marketplace URL |
 
-Enable: repo Settings → Pages → Source "Deploy from a branch" → branch `main`, folder `/docs`.
-For a custom domain, add a `CNAME` file here with the domain.
+Also in the add-on (`practicelens` repo, `Code.gs`): `USER_AGENT` must contain the real contact email (Cliniko requirement).
