@@ -11,63 +11,64 @@
   <a class="logo" href="index.html">Practice<span>Lens</span></a>
   <nav><a href="getting-started.html">Getting started</a><a href="index.html#reports">Reports</a><a href="index.html#pricing">Pricing</a><a href="index.html#contact">Contact</a></nav>
 </div></header>
-<main class="doc">
-<h1>Getting started</h1>
-<p class="updated">From install to your first report in about 5 minutes.</p>
+<div class="gs-hero"><div class="wrap">
+  <p class="eyebrow">Getting started</p>
+  <h1>From install to your first report in 5 minutes</h1>
+  <p>Seven short steps. No formulas, no exports.</p>
+</div></div>
+<div class="wrap gs-layout">
+<nav class="toc" aria-label="Steps"><p>On this page</p><ol><li><a href="#install">Install the add-on</a></li><li><a href="#consent">Allow access in Google</a></li><li><a href="#api-key">Get your Cliniko API key</a></li><li><a href="#connect">Connect</a></li><li><a href="#import">Import your reports</a></li><li><a href="#results">See your reports</a></li><li><a href="#refresh">Keep it up to date</a></li><li><a href="#troubleshooting">Troubleshooting</a></li></ol></nav>
+<main class="gs-main">
+<article class="step" id="install">
+  <div class="step-num">1</div>
+  <div class="step-body"><h2>Install the add-on</h2><ol><li>Open any Google Sheets file.</li><li><b>Extensions → Add-ons → Get add-ons</b>, search <b>PracticeLens</b>, click <b>Install</b>.</li><li>Open it: <b>Extensions → PracticeLens → Open PracticeLens</b>.</li></ol></div>
+  <div class="step-aside"><div class="step-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="6" width="36" height="36" rx="8" fill="#e8f5f2"/><path d="M24 15v18M15 24h18" stroke="#0f7b6c" stroke-width="4" stroke-linecap="round"/></svg></div></div>
+</article>
+<article class="step" id="consent">
+  <div class="step-num">2</div>
+  <div class="step-body"><h2>Allow access in Google</h2><p>PracticeLens asks to edit <b>only this spreadsheet</b>, connect to Cliniko, and show its sidebar.</p>
+<div class="callout"><b>See "Google hasn't verified this app"?</b><br>During early access this is expected. Click <b>Advanced</b> → <b>Go to PracticeLens (unsafe)</b> → <b>Allow</b>. <a href="privacy.html">What we access</a></div></div>
+  <div class="step-aside"><div class="step-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="6" width="36" height="36" rx="8" fill="#e8f5f2"/><path d="M24 12l10 4v8c0 7-4.5 11-10 13-5.5-2-10-6-10-13v-8z" fill="none" stroke="#0f7b6c" stroke-width="3.5" stroke-linejoin="round"/><path d="M19 24l4 4 7-8" fill="none" stroke="#0f7b6c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+</article>
+<article class="step" id="api-key">
+  <div class="step-num">3</div>
+  <div class="step-body"><h2>Get your Cliniko API key</h2><ol><li>Sign in to Cliniko as a user with reports access (admin works best).</li><li>Your name → <b>My info → Manage API keys → Add an API key</b>.</li><li>Name it "PracticeLens" and copy it. Cliniko shows it only once.</li></ol>
+<p class="hint">The key ends with your region, like <code>-au1</code>, <code>-uk1</code> or <code>-eu1</code>. Keep it private.</p></div>
+  <div class="step-aside"><div class="step-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="6" width="36" height="36" rx="8" fill="#e8f5f2"/><circle cx="19" cy="24" r="6" fill="none" stroke="#0f7b6c" stroke-width="3.5"/><path d="M25 24h12M33 24v5" stroke="#0f7b6c" stroke-width="3.5" stroke-linecap="round"/></svg></div></div>
+</article>
+<article class="step" id="connect">
+  <div class="step-num">4</div>
+  <div class="step-body"><h2>Connect</h2><p>Paste the key in the sidebar and click <b>Connect</b>. You'll see <i>Connected to Cliniko</i>.</p><p class="hint">The key is stored privately in your Google account. People you share the sheet with can't see it.</p></div>
+  <div class="step-aside"><div class="step-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="6" width="36" height="36" rx="8" fill="#e8f5f2"/><path d="M20 28l8-8M17 23l-3 3a5 5 0 007 7l3-3M31 25l3-3a5 5 0 00-7-7l-3 3" fill="none" stroke="#0f7b6c" stroke-width="3.5" stroke-linecap="round"/></svg></div></div>
+</article>
+<article class="step" id="import">
+  <div class="step-num">5</div>
+  <div class="step-body"><h2>Import your reports</h2><ol><li>Pick a report and how many months back.</li><li><b>Import selected</b> creates that one report.</li><li><b>Import all reports</b> creates all three at once.</li></ol><p class="hint">Each report gets its own sheet. Revenue also gets a monthly chart.</p></div>
+  <figure class="step-wide"><img class="shot sidebar-big" src="img/sidebar.png" alt="PracticeLens sidebar with Import buttons"><figcaption>The PracticeLens sidebar.</figcaption></figure>
+</article>
+<article class="step" id="results">
+  <div class="step-num">6</div>
+  <div class="step-body"><h2>See your reports</h2><p>Each report is a normal Google Sheet you can filter, chart and share.</p></div>
+  <figure class="step-wide"><img class="shot narrow-l" src="img/revenue-table.png" alt="Revenue report table"><figcaption><b>Revenue</b> by practitioner and month.</figcaption></figure>
+  <figure class="step-wide"><img class="shot narrow" src="img/revenue-chart.png" alt="Revenue per month chart"><figcaption>The Revenue sheet also gets a <b>monthly chart</b>.</figcaption></figure>
+  <figure class="step-wide"><img class="shot narrow-a" src="img/appointments-crop.png" alt="Appointments report"><figcaption><b>Appointments</b>: booked, attended, cancelled and no-shows.</figcaption></figure>
+  <figure class="step-wide"><img class="shot narrow" src="img/patients-crop.png" alt="New and returning patients report"><figcaption><b>New vs returning patients</b> by month.</figcaption></figure>
+  <p class="hint step-wide">Screenshots from a test Cliniko account with fictional data.</p>
+</article>
+<article class="step" id="refresh">
+  <div class="step-num">7</div>
+  <div class="step-body"><h2>Keep it up to date</h2><p>Click <b>Refresh all</b> to update every report in the spreadsheet with the period you last chose.</p></div>
+  <div class="step-aside"><div class="step-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="6" width="36" height="36" rx="8" fill="#e8f5f2"/><path d="M33 20a10 10 0 10 1 8" fill="none" stroke="#0f7b6c" stroke-width="3.5" stroke-linecap="round"/><path d="M34 13v7h-7" fill="none" stroke="#0f7b6c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+</article>
 
-<h2>1. Install the add-on</h2>
-<ol>
-  <li>Open a Google Sheets file (or create a new one).</li>
-  <li>Go to <strong>Extensions → Add-ons → Get add-ons</strong>, search for <strong>PracticeLens</strong> and click <strong>Install</strong>.</li>
-  <li>Open it with <strong>Extensions → PracticeLens → Open PracticeLens</strong>. The sidebar appears on the right.</li>
-</ol>
-
-<h2>2. Allow access in Google</h2>
-<p>Google asks you to allow PracticeLens to:</p>
-<ul>
-  <li>edit only the spreadsheet you use it in,</li>
-  <li>connect to an external service (Cliniko),</li>
-  <li>show its sidebar.</li>
-</ul>
-<p><strong>"Google hasn't verified this app"?</strong> While PracticeLens is in early access, Google may show this warning. Click <strong>Advanced</strong>, then <strong>Go to PracticeLens (unsafe)</strong>, then <strong>Allow</strong>. The warning goes away once Google finishes its review. See the <a href="getting-started.html">Getting started</a><a href="privacy.html">Privacy Policy</a> for exactly what is accessed.</p>
-
-<h2>3. Get your Cliniko API key</h2>
-<ol>
-  <li>Sign in to Cliniko with a user that has access to reports (an admin user works best).</li>
-  <li>Click your name, then <strong>My info → Manage API keys → Add an API key</strong>.</li>
-  <li>Give it a name such as "PracticeLens" and copy the key. Cliniko shows it only once.</li>
-</ol>
-<p>The key ends with your region, for example <code>-au1</code>, <code>-uk1</code> or <code>-eu1</code>. Treat it like a password.</p>
-
-<h2>4. Connect</h2>
-<p>Paste the key into the sidebar and click <strong>Connect</strong>. PracticeLens checks it with Cliniko and shows <em>Connected</em>. The key is stored privately in your Google account. Other people with access to the spreadsheet cannot see it.</p>
-
-<h2>5. Import your first report</h2>
-<ol>
-  <li>Choose a report: Revenue, Appointments, or New and returning patients.</li>
-  <li>Choose how many months back (3 to 24).</li>
-  <li>Click <strong>Import selected</strong>. The report appears on its own sheet. The Revenue report also gets a monthly chart.</li>
-</ol>
-<p>Want everything at once? Click <strong>Import all reports</strong> to create all three sheets for the chosen period.</p>
-<img class="shot" src="img/sidebar.png" alt="PracticeLens sidebar" style="max-width:330px">
-
-<h2>6. Keep reports up to date</h2>
-<p>Click <strong>Refresh all</strong> to re-run every report already in this spreadsheet, each with the period you last chose.</p>
-
-<h2>Troubleshooting</h2>
-<table>
-  <tr><th>Message</th><th>What to do</th></tr>
-  <tr><td>This does not look like a Cliniko API key</td><td>Copy the whole key again. It must end with a region such as <code>-au1</code>.</td></tr>
-  <tr><td>Cliniko rejected the API key</td><td>The key was deleted or mistyped. Create a new one in Cliniko and connect again.</td></tr>
-  <tr><td>This Cliniko user has no access to this data</td><td>Use a key from a Cliniko user with admin or reports access.</td></tr>
-  <tr><td>Cliniko account not found</td><td>The region at the end of the key is wrong. Copy the full key from Cliniko.</td></tr>
-  <tr><td>No data in Cliniko for the last N month(s)</td><td>Choose a longer period, or check that the account has appointments or invoices.</td></tr>
-  <tr><td>Cliniko is rate limiting requests</td><td>Large accounts can hit Cliniko's limits. Wait a minute and try again.</td></tr>
-  <tr><td>Could not reach Cliniko</td><td>Check your internet connection and try again.</td></tr>
-  <tr><td>The sidebar or menu doesn't show</td><td>Reload the spreadsheet. If you are signed in to several Google accounts, try a private window with just one.</td></tr>
-</table>
-<p>To stop using PracticeLens, click <strong>Disconnect</strong> in the sidebar and uninstall the add-on. Still stuck? Email <a href="mailto:hello@practicelens.example">hello@practicelens.example</a>.</p>
+<section id="troubleshooting" class="trouble">
+  <h2>Troubleshooting</h2>
+  <p class="hint">Click a message you see in the sidebar.</p>
+  <details><summary>This does not look like a Cliniko API key</summary><p>Copy the whole key again. It must end with a region such as <code>-au1</code>.</p></details><details><summary>Cliniko rejected the API key</summary><p>The key was deleted or mistyped. Create a new one in Cliniko and connect again.</p></details><details><summary>This Cliniko user has no access to this data</summary><p>Use a key from a Cliniko user with admin or reports access.</p></details><details><summary>Cliniko account not found</summary><p>The region at the end of the key is wrong. Copy the full key from Cliniko.</p></details><details><summary>No data in Cliniko for the last N month(s)</summary><p>Pick a longer period, or check the account has appointments or invoices.</p></details><details><summary>Cliniko is rate limiting requests</summary><p>Large accounts can hit Cliniko limits. Wait a minute and try again.</p></details><details><summary>Could not reach Cliniko</summary><p>Check your internet connection and try again.</p></details><details><summary>The menu or sidebar doesn't show</summary><p>Reload the sheet. Signed in to several Google accounts? Try a private window with one.</p></details>
+  <div class="callout">Still stuck? Email <a href="mailto:hello@practicelens.example">hello@practicelens.example</a>. To stop using PracticeLens, click <b>Disconnect</b> and uninstall the add-on.</div>
+</section>
 </main>
+</div>
 <footer><div class="wrap">
   <a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="index.html#contact">Contact</a>
   <p>© 2026 PracticeLens.</p>
